@@ -14,18 +14,18 @@ let package = Package(
   targets: [
     .binaryTarget(
       name: "STAIdentify",
-      url: "https://identify-pods.stoneage.com.br/STAIdentify/STAIdentify_1.29.1/STAIdentify.xcframework.zip",
-      checksum: "e23f2fcbfcc1a9b6426c20fc6e0a5bb665d4db59d69a6f896fc0b9cbea10dfbb"
+      url: "https://identify-pods.stoneage.com.br/STAIdentify/STAIdentify_1.32.1/STAIdentify.xcframework.zip",
+      checksum: "75366d58f81956095f5b534883bdeb39c160ccd943c831ac60de87a2f2ef2b6f"
     ),
     .binaryTarget(
       name: "IDLiveFaceCamera",
-      url: "https://identify-pods.stoneage.com.br/STAIdentify/STAIdentify_1.29.1/Libraries/iad-2_5_0/Frameworks/IDLiveFaceCamera.xcframework.zip",
-      checksum: "f051143c2cf884eac4d3ae7840cd055404a4ffdaf1114e72b9c4ee673c73bbb4"
+      url: "https://identify-pods.stoneage.com.br/STAIdentify/STAIdentify_1.32.1/Libraries/iad-2_5_0/Frameworks/IDLiveFaceCamera.xcframework.zip",
+      checksum: "91a2fecf9ed782a251f971602c9aca4437b62866410877d8c3af36ab4b720778"
     ),
     .binaryTarget(
       name: "IDLiveFaceIAD",
-      url: "https://identify-pods.stoneage.com.br/STAIdentify/STAIdentify_1.29.1/Libraries/iad-2_5_0/Frameworks/IDLiveFaceIAD.xcframework.zip",
-      checksum: "21973524c04538b4bbce83c8a2474af7a2e3da2ab366d96c58e4bb4ee77f8b72"
+      url: "https://identify-pods.stoneage.com.br/STAIdentify/STAIdentify_1.32.1/Libraries/iad-2_5_0/Frameworks/IDLiveFaceIAD.xcframework.zip",
+      checksum: "031ee6dd36a728c58eb0e018cc552cfe59f15716ff0287c33e48fbb3c0a06425"
     ),
     .target(
       name: "STAIdentifySPM",
